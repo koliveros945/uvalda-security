@@ -1,1 +1,0 @@
-public interface PaymentMethodRepository extends JpaRepository<PaymentMethod, Long> {
